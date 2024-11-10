@@ -1,6 +1,6 @@
 # Guus Decentralized Storage Project Roadmap
 
-## Phase 1: Foundation and Core Forking
+## Phase 1: Foundation 
 **Timeline:** Months 1-3
 
 1. **Project Planning and Design**
