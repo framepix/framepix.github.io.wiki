@@ -8,7 +8,7 @@
    - Finalize architecture and technical specifications for file storage.
    - Establish the primary features and limitations of file/image storage (e.g., file size limits, file types).
 
-2. **Fork Guus Core**
+2. **Guus Core**
    - Guus’s source code and set up a development repository on GitHub.
    - Integrate necessary dependencies and update blockchain parameters to accommodate file storage.
    - Begin modifications to the Guus core to support decentralized storage structures.
